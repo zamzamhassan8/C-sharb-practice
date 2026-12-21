@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Desktop\\Assament Command Builder object Builder\\Command Builder object Builder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{065E1B20-6F94-4F55-9D71-6503E34DDF85}|Command Builder object Builder\\Command Builder object Builder.csproj|c:\\users\\hp\\onedrive\\desktop\\assament command builder object builder\\command builder object builder\\command builder object builder\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{065E1B20-6F94-4F55-9D71-6503E34DDF85}|Command Builder object Builder\\Command Builder object Builder.csproj|solutionrelative:command builder object builder\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065E1B20-6F94-4F55-9D71-6503E34DDF85}|Command Builder object Builder\\Command Builder object Builder.csproj|C:\\Users\\hp\\OneDrive\\Desktop\\Assament Command Builder object Builder\\Command Builder object Builder\\command builder object builder\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065E1B20-6F94-4F55-9D71-6503E34DDF85}|Command Builder object Builder\\Command Builder object Builder.csproj|solutionrelative:command builder object builder\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\Assament Command Builder object Builder\\Command Builder object Builder\\Command Builder object Builder\\Form1.cs",
+              "RelativeDocumentMoniker": "Command Builder object Builder\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\Assament Command Builder object Builder\\Command Builder object Builder\\Command Builder object Builder\\Form1.cs",
+              "RelativeToolTip": "Command Builder object Builder\\Form1.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAwHMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T19:00:22.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\Assament Command Builder object Builder\\Command Builder object Builder\\Command Builder object Builder\\Form1.cs",
+              "RelativeDocumentMoniker": "Command Builder object Builder\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\Assament Command Builder object Builder\\Command Builder object Builder\\Command Builder object Builder\\Form1.cs [Design]",
+              "RelativeToolTip": "Command Builder object Builder\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T13:41:26.299Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

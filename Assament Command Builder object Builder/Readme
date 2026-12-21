@@ -1,0 +1,49 @@
+# SQL Command Builder Object in C#
+
+## Project Description
+SQL Command Builder Object is a feature in C# ADO.NET used to automatically generate SQL INSERT, UPDATE, and DELETE commands. It works with SqlDataAdapter to manage database records easily.
+
+## Technologies Used
+- C#
+- Windows Forms
+- SQL Server
+- ADO.NET
+- SqlDataAdapter
+- SqlCommandBuilder
+
+## Main Features
+1. **INSERT:** Add new records to the database.
+2. **UPDATE:** Modify existing records.
+3. **DELETE:** Remove records from the database.
+4. **SELECT:** Retrieve records from the database.
+
+## How It Works
+1. SqlConnection connects C# to SQL Server.
+2. SqlDataAdapter retrieves data from the database.
+3. SqlCommandBuilder automatically generates INSERT, UPDATE, and DELETE commands.
+4. DataAdapter.Update() saves changes to the database.
+
+## Example Code
+
+```csharp
+SqlDataAdapter adapter = new SqlDataAdapter(
+    "SELECT * FROM Students", connection);
+
+SqlCommandBuilder builder = new SqlCommandBuilder(adapter);
+
+DataTable dt = new DataTable();
+adapter.Fill(dt);
+
+dt.Rows[0]["Name"] = "Ahmed";
+
+adapter.Update(dt);
+```
+
+## Advantages
+- Reduces manual SQL coding.
+- Saves development time.
+- Makes database operations easier.
+- Automatically generates SQL commands.
+
+## Conclusion
+SQL Command Builder Object makes database programming easier by generating SQL commands automatically through SqlDataAdapter. It helps developers manage database records using C# and SQL Server.

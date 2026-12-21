@@ -1,0 +1,11 @@
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\bin\Debug\Command Builder object Builder.exe.config
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\bin\Debug\Command Builder object Builder.exe
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\bin\Debug\Command Builder object Builder.pdb
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\obj\Debug\Command Builder object Builder.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\obj\Debug\Command_Builder_object_Builder.Form1.resources
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\obj\Debug\Command_Builder_object_Builder.Properties.Resources.resources
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\obj\Debug\Command Builder object Builder.csproj.GenerateResource.cache
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\obj\Debug\Command Builder object Builder.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\obj\Debug\Command Builder object Builder.exe
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\obj\Debug\Command Builder object Builder.pdb
+C:\Users\hp\OneDrive\Desktop\Command Builder object Builder\Command Builder object Builder\obj\Debug\Command Builder object Builder.exe.config

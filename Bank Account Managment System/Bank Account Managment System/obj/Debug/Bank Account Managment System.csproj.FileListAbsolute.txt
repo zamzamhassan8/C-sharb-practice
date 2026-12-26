@@ -1,0 +1,11 @@
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\bin\Debug\Bank Account Managment System.exe.config
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\bin\Debug\Bank Account Managment System.exe
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\bin\Debug\Bank Account Managment System.pdb
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\obj\Debug\Bank Account Managment System.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\obj\Debug\Bank_Account_Managment_System.Properties.Resources.resources
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\obj\Debug\Bank Account Managment System.csproj.GenerateResource.cache
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\obj\Debug\Bank Account Managment System.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\obj\Debug\Bank Account Managment System.exe
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\obj\Debug\Bank Account Managment System.pdb
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\obj\Debug\Bank Account Managment System.exe.config
+C:\Users\hp\OneDrive\Desktop\Bank Account Managment System\Bank Account Managment System\obj\Debug\Bank_account_management_ststem.Form1.resources
